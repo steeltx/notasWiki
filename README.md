@@ -48,6 +48,8 @@
 
 # Docker 
 
+- [Ejecutar Spring Initializr en Docker](/docker/start-spring-local.md)
+
 - [Instalación de Oracle Database 21c en Docker](/docker/oracle21c-docker.md)
 
 - [PostgreSQL (v18) en Docker](/docker/dockerPostgreSQL.md)
