@@ -2,6 +2,10 @@
 
 # Linux
 
+## IA
+
+- [Uso de IA en local con Ollama en Ubuntu Server 26 LTS](/ia/ia-local-ubuntu.md)
+
 ## Cloud
 
 - [Instalación y configuración de Dokploy en OVHcloud para el despliegue de aplicaciones](/cloud/ovhcloud-dokploy.md)
