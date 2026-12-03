@@ -1,4 +1,4 @@
-# Uso de IA en local con Ollama en Ubuntu Server 26 LTS
+# Servidor de IA en local con Ollama en Ubuntu Server 26 LTS
 
 En esta guía aprenderemos a ejecutar modelos de inteligencia artificial de forma local mediante **Ollama**, usando **Ubuntu Server 26.04 LTS** en un entorno sin interfaz gráfica.
 
@@ -182,7 +182,7 @@ Este comando inicia el modelo qwen2.5-coder:7b en la terminal y habilita el modo
 - Una vez que termine de cargarse, podemos realizar una consulta directamente desde la terminal, por ejemplo:
 
 ```bash
->>> Explicame que es spring boot en 2 párrafos 
+>>> Explícame que es spring boot en 2 párrafos 
 ```
 
 - Mientras se esta procesando la respuesta, podemos abrir otra terminal y ejecutar el siguiente comando para verificar que se esta usando la tarjeta gráfica.
