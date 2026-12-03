@@ -4,7 +4,9 @@
 
 ## IA
 
-- [Uso de IA en local con Ollama en Ubuntu Server 26 LTS](/ia/ia-local-ubuntu.md)
+- [Clientes para conectarse a un servidor de IA local con Ollama (GNU/Linux)](/ia/clientes-ollama-linux.md)
+
+- [Servidor de IA en local con Ollama en Ubuntu Server 26 LTS](/ia/ia-local-ubuntu.md)
 
 ## Cloud
 
